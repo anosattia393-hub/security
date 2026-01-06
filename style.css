@@ -1,0 +1,17 @@
+body {
+  background: #0f172a;
+  color: white;
+  font-family: Arial;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+li {
+  background: #1e293b;
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
